@@ -41,7 +41,7 @@ Set your Ollama API key as an environment variable:
 
 **Option 1: Create `.env` file** (recommended for development)
 ```bash
-EXPO_PUBLIC_OLLAMA_API_KEY=53b95c9d04fc4135b13ad5c4e52049a6.ZskpZW-1R7yA8mVf_7h7lmtS
+EXPO_PUBLIC_OLLAMA_API_KEY=53b95c9d04fc**********b13ad5c4e52049a6.ZskpZW-*************
 EXPO_PUBLIC_OLLAMA_API_URL=https://api.ollama.com/v1/chat/completions
 ```
 
